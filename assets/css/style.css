@@ -1,0 +1,487 @@
+/* CHMSU IP System Custom Styles */
+
+:root {
+    --chmsu-green: #2E7D32;
+    --chmsu-orange: #FF8F00;
+    --chmsu-light-green: #4CAF50;
+    --chmsu-light-orange: #FFB74D;
+}
+
+
+/* Global Styles */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+
+/* CHMSU Brand Colors */
+
+.bg-chmsu {
+    background: linear-gradient(135deg, var(--chmsu-green) 0%, var(--chmsu-light-green) 100%);
+}
+
+.text-chmsu {
+    color: var(--chmsu-green);
+}
+
+.btn-chmsu {
+    background-color: var(--chmsu-green);
+    border-color: var(--chmsu-green);
+    color: white;
+}
+
+.btn-chmsu:hover {
+    background-color: var(--chmsu-light-green);
+    border-color: var(--chmsu-light-green);
+    color: white;
+}
+
+.btn-chmsu-orange {
+    background-color: var(--chmsu-orange);
+    border-color: var(--chmsu-orange);
+    color: white;
+}
+
+.btn-chmsu-orange:hover {
+    background-color: var(--chmsu-light-orange);
+    border-color: var(--chmsu-light-orange);
+    color: white;
+}
+
+
+/* Navbar */
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* Logo Enhancement */
+.logo-container {
+    background: white;
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.logo-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand .logo-container img {
+    border-radius: 50%;
+    background: white;
+    padding: 2px;
+}
+
+/* Hero Logo Section */
+.hero-logo {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    display: inline-block;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.hero-logo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.hero-logo img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Logo with Background */
+.logo-with-bg {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid rgba(46, 125, 50, 0.1);
+    display: inline-block;
+}
+
+.logo-with-bg img {
+    border-radius: 8px;
+    background: white;
+    padding: 5px;
+}
+
+/* Additional Logo Enhancements */
+.hero-logo img {
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+/* Logo Animation */
+@keyframes logoFloat {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.hero-logo {
+    animation: logoFloat 3s ease-in-out infinite;
+}
+
+/* Responsive Logo */
+@media (max-width: 768px) {
+    .hero-logo img {
+        max-width: 150px;
+    }
+
+    .logo-container {
+        padding: 6px;
+    }
+
+    .navbar-brand .logo-container img {
+        height: 35px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-logo img {
+        max-width: 120px;
+    }
+
+    .hero-logo {
+        padding: 15px;
+    }
+}
+
+
+/* Cards */
+
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--chmsu-green) 0%, var(--chmsu-light-green) 100%);
+    color: white;
+    border-bottom: none;
+    font-weight: bold;
+}
+
+
+/* Status Badges */
+
+.badge {
+    font-size: 0.75em;
+    padding: 0.5em 0.75em;
+}
+
+.badge-primary {
+    background-color: #007bff;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+}
+
+.badge-success {
+    background-color: #28a745;
+}
+
+.badge-danger {
+    background-color: #dc3545;
+}
+
+
+/* Forms */
+
+.form-control:focus {
+    border-color: var(--chmsu-light-green);
+    box-shadow: 0 0 0 0.2rem rgba(76, 175, 80, 0.25);
+}
+
+
+/* Login/Register Pages */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, var(--chmsu-green) 0%, var(--chmsu-light-green) 100%);
+}
+
+.auth-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.auth-header {
+    background: linear-gradient(135deg, var(--chmsu-orange) 0%, var(--chmsu-light-orange) 100%);
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+.auth-body {
+    padding: 2rem;
+}
+
+/* Auth Logo Enhancement */
+.auth-logo-container {
+    background: white;
+    border-radius: 50%;
+    padding: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    display: inline-block;
+    transition: all 0.3s ease;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.auth-logo-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.auth-logo-container img {
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+
+/* Dashboard Stats */
+
+.stat-card {
+    border-left: 4px solid var(--chmsu-green);
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--chmsu-green);
+    margin: 0;
+}
+
+.stat-label {
+    color: #6c757d;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+/* Application Cards */
+
+.application-card {
+    border-left: 4px solid var(--chmsu-orange);
+    transition: all 0.3s ease;
+}
+
+.application-card:hover {
+    border-left-color: var(--chmsu-green);
+}
+
+
+/* File Upload */
+
+.file-upload {
+    border: 2px dashed var(--chmsu-light-green);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    background-color: #f8fff8;
+    transition: all 0.3s ease;
+}
+
+.file-upload:hover {
+    border-color: var(--chmsu-green);
+    background-color: #f0fff0;
+}
+
+.file-upload.dragover {
+    border-color: var(--chmsu-orange);
+    background-color: #fff8f0;
+}
+
+
+/* Activity Timeline */
+
+.activity-timeline {
+    position: relative;
+    padding-left: 2rem;
+}
+
+.activity-timeline::before {
+    content: '';
+    position: absolute;
+    left: 0.5rem;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--chmsu-light-green);
+}
+
+.activity-item {
+    position: relative;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.activity-item::before {
+    content: '';
+    position: absolute;
+    left: -1.5rem;
+    top: 1.5rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--chmsu-green);
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px var(--chmsu-green);
+}
+
+
+/* Notifications */
+
+.notification-item {
+    border-left: 4px solid var(--chmsu-orange);
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.notification-item.unread {
+    background-color: #fff8f0;
+    border-left-color: var(--chmsu-green);
+}
+
+
+/* Tables */
+
+.table {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.table thead th {
+    background-color: var(--chmsu-green);
+    color: white;
+    border: none;
+    font-weight: 600;
+}
+
+.table tbody tr:hover {
+    background-color: #f8fff8;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .auth-header {
+        padding: 1.5rem;
+    }
+
+    .auth-body {
+        padding: 1.5rem;
+    }
+
+    .stat-card {
+        margin-bottom: 1rem;
+    }
+
+    .activity-timeline {
+        padding-left: 1rem;
+    }
+
+    .activity-item::before {
+        left: -0.75rem;
+    }
+}
+
+
+/* Loading Animation */
+
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, .3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Success/Error Messages */
+
+.alert {
+    border: none;
+    border-radius: 8px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-left: 4px solid #28a745;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-left: 4px solid #dc3545;
+    color: #721c24;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+    color: #856404;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-left: 4px solid #17a2b8;
+    color: #0c5460;
+}
